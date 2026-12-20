@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Open approach",
+    "distance_m": 80,
+    "speed_mps": 8,
+    "stale": false
+  },
+  {
+    "name": "Vehicle approaching",
+    "distance_m": 30,
+    "speed_mps": 7,
+    "stale": false
+  },
+  {
+    "name": "Short time gap",
+    "distance_m": 12,
+    "speed_mps": 8,
+    "stale": false
+  },
+  {
+    "name": "Sensor unavailable",
+    "distance_m": null,
+    "speed_mps": null,
+    "stale": true
+  }
+]

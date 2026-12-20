@@ -1,0 +1,5 @@
+Sensor layer (camera + calibrated range/speed sensor)
+        -> observation validation / stale-data watchdog
+        -> time-to-arrival risk engine
+        -> local dashboard + event log
+        -> ESP32 LED / buzzer warning output
